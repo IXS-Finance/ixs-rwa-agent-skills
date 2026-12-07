@@ -42,8 +42,8 @@ These values are grounded in the current IXS codebase and were verified against 
 - API vault id: `ixs-tokenized-vault-base-sepolia`
 - ERC-4626 vault: `0x9421a6C925D466Ac22956B1a7D553c3E74F59571`
 - shared USDC asset: `0xbBCa80a7116aE46B0f249D279EF43f86274dc4f4`
-- API base URL: `https://api-dev-v2.ixs.finance`
-- MCP URL: `https://api-dev-v2.ixs.finance/mcp`
+- API base URL: `https://api-dev.ixs.finance`
+- MCP URL: `https://api-dev.ixs.finance/mcp`
 - Base Sepolia RPC default: `https://sepolia.base.org`
 
 ## API And On-Chain Split
