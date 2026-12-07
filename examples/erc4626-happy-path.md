@@ -4,7 +4,7 @@ This is the simplest end-to-end flow for an agent runtime integrating the public
 
 ## Inputs
 
-- `IXS_MCP_URL=https://api-dev-v2.ixs.finance/mcp`
+- `IXS_MCP_URL=https://api-dev.ixs.finance/mcp`
 - `IXS_VAULT_ID=ixs-tokenized-vault-base-sepolia`
 - `IXS_VAULT_CHAIN_ID=84532`
 - `IXS_VAULT_ADDRESS=0x9421a6C925D466Ac22956B1a7D553c3E74F59571`
